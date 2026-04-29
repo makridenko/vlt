@@ -1,0 +1,16 @@
+[project]
+name = "vlt"
+version = "0.0.1"
+description = "A Unix-compatible command-line vault for securely storing secrets"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+vlt = "vlt.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = []
